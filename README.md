@@ -16,7 +16,7 @@ According the statements above, Olaf Animatronic's battery life is less than 2 h
 ## How long can a public appearance of an Olaf Animatronic be? 
 In the "A Celebration of Arendelle" Show and "The Arendelle Carollers" Show at Disneyland Paris, the Olaf Animatronic will appear for roughly 15 minutes. In a normal day, Olaf Animatronic is able to perform in the "A Celebration of Arendelle" Show and "The Arendelle Carollers" Show for a total of 5 times. 
 
-Olaf Animatronic will appear for around 10–15 minutes. It will appear 2 times in one day separated with a 1.5–2 hour interval. Having met the Olaf Animatronic in Hong Kong Disneyland for at least 4 times, so I say this with some certainty. 
+Olaf Animatronic will appear for around 10–15 minutes. It will appear 2 times in one day separated with a 1.5–3 hour interval. Having met the Olaf Animatronic in Hong Kong Disneyland for at least 4 times, so I say this with some certainty. 
 ## Conclusion
 **Olaf Animatronic's battery life is less than 2 hours. It is able to perform for roughly 10–15 minutes for multiple times a day.** 
 
